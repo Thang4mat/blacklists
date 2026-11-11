@@ -5,3 +5,4 @@
 @@||garena.com^$important
 @@||sfl*.web.app^$important
 @@||susercontent.com^$important
+@@||adsense.google.com^$important
