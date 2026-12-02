@@ -371,7 +371,6 @@ xn--12cmb2ccf5rsb7e.net###widget_04
 >>>>>>> b6e62ade46c01dbecc48966b2033a45915600bde
 
 ||tndeal.io^
-||collector.moonforge.co^
 ||downloadtonic.org^
 ||un-locked.org^
 ||cdburnerxp.com^
